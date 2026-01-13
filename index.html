@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rock Paper Scissors Game</title>
+
+    <!-- IMPORTANT FOR MOBILE RESPONSIVENESS -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= LOGIN SECTION ================= -->
+<div id="loginSection">
+    <div class="login-box">
+        <h1>Login to Play</h1>
+
+        <label>Username</label>
+        <input type="text" id="username" placeholder="Enter username">
+
+        <label>Password</label>
+        <input type="password" id="password" placeholder="Enter password">
+
+        <button onclick="login()">Login</button>
+    </div>
+</div>
+
+<!-- ================= GAME SECTION ================= -->
+<div id="gameSection" style="display:none;">
+
+    <h1>Welcome, <span id="playerName"></span>!</h1>
+    <p>Select an option to play against the computer</p>
+
+    <!-- SCOREBOARD -->
+    <div class="scoreboard">
+        <p>You: <span id="userScore">0</span></p>
+        <p>Computer: <span id="computerScore">0</span></p>
+    </div>
+
+    <!-- GAME BUTTONS -->
+    <div class="buttons">
+        <img src="rock.png" alt="Rock" onclick="playGame('Rock')">
+        <img src="paper.png" alt="Paper" onclick="playGame('Paper')">
+        <img src="scissors.png" alt="Scissors" onclick="playGame('Scissors')">
+    </div>
+
+    <!-- RESULT DISPLAY -->
+    <div class="result">
+        <p id="userChoice"></p>
+        <p id="computerChoice"></p>
+        <h2 id="winner"></h2>
+    </div>
+
+    <!-- HISTORY TABLE -->
+    <h3>Game History</h3>
+    <table id="history">
+        <tr>
+            <th>Round</th>
+            <th>Your Choice</th>
+            <th>Computer Choice</th>
+            <th>Winner</th>
+        </tr>
+    </table>
+
+    <!-- IMAGE -->
+    <h3>Rock Paper Scissors Diagram</h3>
+    <img src="rpss.jpg" alt="Rock Paper Scissors Diagram" class="game-image">
+
+    <!-- VIDEO -->
+    <h3>How to Play (Tutorial)</h3>
+    <video controls>
+        <source src="tutorial.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <!-- RESET BUTTON -->
+    <button class="reset" onclick="resetGame()">Reset Game</button>
+    <button class="logout" onclick="logout()">Logout</button>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            Created by: <strong>Billy Ochieng Otieno</strong><br>
+            Electrical & Electronic Engineering Student<br>
+            Machakos University
+        </p>
+    </footer>
+
+</div>
+
+<!-- ================= JAVASCRIPT ================= -->
+<script src="script.js"></script>
+
+<script>
+    function login() {
+        let user = document.getElementById("username").value;
+        let pass = document.getElementById("password").value;
+
+        if (user === "" || pass === "") {
+            alert("Please fill in both fields");
+        } else {
+            document.getElementById("loginSection").style.display = "none";
+            document.getElementById("gameSection").style.display = "block";
+            document.getElementById("playerName").innerText = user;
+        }
+    }
+</script>
+
+</body>
+</html>

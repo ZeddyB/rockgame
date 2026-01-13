@@ -1,0 +1,215 @@
+/* RESET */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background-image: url("background.jfif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    text-align: center;
+    color: #2c3e50;
+    font-size: 18px; /* BASE SIZE */
+    padding: 10px;
+}
+
+/* HEADINGS */
+h1 {
+    margin: 20px 0;
+}
+
+h3 {
+    margin: 30px 0 10px;
+}
+
+/* ================= LOGIN ================= */
+#loginSection {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.login-box {
+    background-color: white;
+    width: 90%;
+    max-width: 350px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.2);
+}
+
+.login-box input {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    font-size: 1rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 14px;
+    font-size: 1.1rem;
+    background-color: #3498db;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    background-color: #2980b9;
+}
+
+/* ================= GAME SECTION ================= */
+#gameSection {
+    padding: 20px;
+}
+
+/* SCOREBOARD */
+.scoreboard {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background: white;
+    padding: 15px;
+    margin: 20px auto;
+    border-radius: 10px;
+    width: fit-content;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.15);
+    font-size: 1.1rem;
+}
+
+/* GAME BUTTONS */
+.buttons {
+    margin: 20px 0;
+}
+
+.buttons img {
+    width: 120px;
+    max-width: 30%;
+    margin: 10px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.buttons img:hover {
+    transform: scale(1.1);
+}
+
+/* RESULTS */
+.result {
+    background: white;
+    padding: 15px;
+    margin: 20px auto;
+    max-width: 450px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.15);
+    font-size: 1.1rem;
+}
+
+/* TABLE */
+table {
+    width: 95%;
+    max-width: 700px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    font-size: 1rem;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #3498db;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* IMAGE */
+.game-image {
+    width: 90%;
+    max-width: 400px;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* VIDEO */
+video {
+    width: 95%;
+    max-width: 500px;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* RESET BUTTON */
+.reset {
+    background-color: #e74c3c;
+    padding: 14px 25px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    margin: 20px;
+}
+
+.reset:hover {
+    background-color: #c0392b;
+}.logout {
+    background-color: #555;
+    padding: 14px 25px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    margin: 10px;
+}
+
+.logout:hover {
+    background-color: #333;
+}
+/* FOOTER */
+footer {
+    margin-top: 40px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* ================= MOBILE OPTIMIZATION ================= */
+@media (max-width: 600px) {
+    body {
+        font-size: 20px; /* BIGGER ON PHONE */
+    }
+
+    .scoreboard {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .buttons img {
+        width: 140px;
+    }
+
+    table {
+        font-size: 1.05rem;
+    }
+}
+
